@@ -1,4 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Modern Exchange
+
+A modern, high-performance currency exchange platform built with Next.js 14, Tailwind CSS, and Framer Motion.
+
+## Features
+
+- **Real-time Currency Conversion**: Instant conversion between 150+ currencies.
+- **Live Market Rates**: View up-to-date exchange rates for global currencies.
+- **Interactive UI**: Smooth animations and transitions using Framer Motion.
+- **Modern Design**: Glassmorphism, gradients, and a dark mode aesthetic.
+- **Responsive**: Fully optimized for mobile, tablet, and desktop devices.
+
+## Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **API**: @fawazahmed0/currency-api
 
 ## Getting Started
 
@@ -15,8 +33,6 @@ bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
